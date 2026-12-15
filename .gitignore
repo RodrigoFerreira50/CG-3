@@ -1,0 +1,10 @@
+build/
+bin/
+obj/
+.DS_Store
+*.zip
+53584-Rodrigo-Ferreira-PL*/
+# gerados pelo programa (make figures volta a gerá-los)
+output/gallery/
+output/phong_study/
+output/*.png
